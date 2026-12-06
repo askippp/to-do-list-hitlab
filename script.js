@@ -77,6 +77,7 @@ form.addEventListener("submit", (event) => {
     if (teks === "") {
         pesan.textContent = "Tugas tidak boleh kosong!";
         input.focus();
+        input.style.borderColor = "red";
         return;
     }
 
