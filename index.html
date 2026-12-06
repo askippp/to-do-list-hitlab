@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+
+<body>
+    <main class="container">
+        <h1>To-Do List</h1>
+
+        <form id="form-tugas">
+            <input type="text" id="input-tugas" placeholder="Tulis tugas baru..." autocomplete="off" autofocus>
+            <button type="submit">Tambah</button>
+        </form>
+
+        <p id="pesan" class="pesan"></p>
+
+        <ul id="daftar-tugas"></ul>
+
+        <p id="kosong" class="kosong">Belum ada tugas.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
